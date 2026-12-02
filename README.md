@@ -166,7 +166,7 @@ The activity log is **on by default**.
 - `images/`: the logos, screenshots and the demo GIF used here.
 - [`docs/RECOMMENDER.md`](docs/RECOMMENDER.md): how Ontology Copilot recommends a generation method.
 - [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md): the requirements Ontology Copilot was designed against.
-- [`docs/ADDING-A-METHOD.md`](docs/ADDING-A-METHOD.md): how authors add their own generation method.
+- [`docs/ADDING-A-METHOD.md`](docs/ADDING-A-METHOD.md): how authors add their own ontology generation method.
 
 ## Licence
 
