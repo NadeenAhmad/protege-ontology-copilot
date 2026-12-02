@@ -33,3 +33,4 @@ Ontology Copilot was designed against the requirements below. FR is a functional
 | NFR1 | Preserve existing identifiers and unaffected ontology content during incremental editing. |
 | NFR2 | Preserve ontology structure and language annotations during label generation and translation. |
 | NFR3 | Minimize repeated context entry across generation and editing operations. |
+| NFR4 | Keep API keys out of application files and logs, state which content is sent to external LLM services, and support local LLM execution. |
