@@ -9,7 +9,7 @@ Ontology Copilot was designed against the requirements below. FR is a functional
 | FR1 | Allow users to define the project's domain, purpose, scope, languages, and constraints. |
 | FR2 | Accept competency questions, user stories, domain documentation, and existing ontologies or ontology fragments as input. |
 | FR3 | Identify candidate concepts and relationships in the supplied input. |
-| FR4 | Recommend a peer-reviewed generation method based on project information and documented method capabilities. |
+| FR4 | Recommend a peer-reviewed ontology generation method based on project information and documented method capabilities. |
 | FR5 | Explain the suitability, prerequisites, and limitations of the recommended method. |
 | FR6 | Allow users to override the method recommendation. |
 | FR7 | Allow users to compare the capabilities of supported methods. |
@@ -24,7 +24,7 @@ Ontology Copilot was designed against the requirements below. FR is a functional
 | FR16 | Record the triggering inputs, method, underlying model where applicable, and rationale for each change set. |
 | FR17 | Generate labels in user-selected languages for ontology elements. |
 | FR18 | Translate existing labels into user-selected languages. |
-| FR19 | Export ontologies in a format compatible with Protégé. |
+| FR19 | Apply accepted changes to the ontology open in Protégé, which users save in any format Protégé supports. |
 
 ## Non-functional requirements
 
