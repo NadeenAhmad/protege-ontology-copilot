@@ -21,7 +21,7 @@ Already installed it with Option 1? **File ▸ Check for plugins…** offers the
 
 ## Install
 
-> **Tested with Protégé 5.6.7 on macOS only.** It may not work with other Protégé versions.
+> **Tested with Protégé 5.6.7 and later 5.6 releases, on macOS and Windows.** It may not work with older Protégé versions.
 
 There are three ways. Option 1 needs no files or folders; if it doesn't work for you, use Option 2. Option 3 is a
 separate copy of Protégé with the Copilot already in it: unzip it and start it; a Protégé you already have stays as it is.
