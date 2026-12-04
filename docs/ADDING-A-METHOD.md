@@ -10,7 +10,7 @@ Ontology Copilot is meant to grow with the community's methods. This guide is fo
 
 ## What to add
 
-Paths are under `src/main/java/com/example/protege/copilot/`.
+The source code is in [`source/`](../source/); paths below are under `source/src/main/java/com/example/protege/copilot/`.
 
 1. **The method card** in `analysis/Methodology.java`. Create it with `new Builder("<name>")`:
    - `require(...)`: the inputs the method cannot run without. Several signals in one call mean "any one of them"; several calls must all be met.
@@ -35,7 +35,7 @@ Paths are under `src/main/java/com/example/protege/copilot/`.
 
 6. **The recommender**, in `analysis/MethodRecommender.java`. From the card alone, `score(...)` already ranks the method by its required and optional inputs. Add a rule only when an input or a methodology should decide for it: `decidedByMaterial(...)` for inputs, `preferences(...)` for the methodology chosen in step 1. Also extend the per-method texts and lists in `tagline(...)`, `reads(...)` and `otherUser(...)`.
 
-7. **Tests and documentation.** `PROTEGE_APP=/path/to/Protégé.app bash build.sh` compiles against the bundles of that Protégé and runs the tests; add a test for the adapter under `test/` (a fixed LLM reply is enough, so the test needs no key). Add the method, its paper and any new rule to [`RECOMMENDER.md`](RECOMMENDER.md), and the method to the README.
+7. **Tests and documentation.** In `source/`, `PROTEGE_APP=/path/to/Protégé.app bash build.sh` compiles against the bundles of that Protégé and runs the tests; add a test for the adapter under `source/test/` (a fixed LLM reply is enough, so the test needs no key). Add the method, its paper and any new rule to [`RECOMMENDER.md`](RECOMMENDER.md), and the method to the README.
 
 ## The pull request
 
