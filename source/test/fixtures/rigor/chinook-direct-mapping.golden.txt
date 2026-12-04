@@ -1,0 +1,407 @@
+ORDER Artist Employee Genre MediaType Playlist Album Customer Track Invoice PlaylistTrack InvoiceLine
+CLASS http://example.org/ontology#Album
+CLASS http://example.org/ontology#Artist
+CLASS http://example.org/ontology#Customer
+CLASS http://example.org/ontology#Employee
+CLASS http://example.org/ontology#Genre
+CLASS http://example.org/ontology#Invoice
+CLASS http://example.org/ontology#InvoiceLine
+CLASS http://example.org/ontology#MediaType
+CLASS http://example.org/ontology#Playlist
+CLASS http://example.org/ontology#PlaylistTrack
+CLASS http://example.org/ontology#Track
+COMMENT http://example.org/ontology#Album Class generated from source table 'Album'.
+COMMENT http://example.org/ontology#Album_AlbumId Data property generated from source column 'Album.AlbumId' with range xsd:integer.
+COMMENT http://example.org/ontology#Album_Title Data property generated from source column 'Album.Title' with range xsd:string.
+COMMENT http://example.org/ontology#Album_hasArtist Object property generated from foreign key 'Album.ArtistId' referencing 'Artist.ArtistId'.
+COMMENT http://example.org/ontology#Artist Class generated from source table 'Artist'.
+COMMENT http://example.org/ontology#Artist_ArtistId Data property generated from source column 'Artist.ArtistId' with range xsd:integer.
+COMMENT http://example.org/ontology#Artist_Name Data property generated from source column 'Artist.Name' with range xsd:string.
+COMMENT http://example.org/ontology#Customer Class generated from source table 'Customer'.
+COMMENT http://example.org/ontology#Customer_Address Data property generated from source column 'Customer.Address' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_City Data property generated from source column 'Customer.City' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_Company Data property generated from source column 'Customer.Company' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_Country Data property generated from source column 'Customer.Country' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_CustomerId Data property generated from source column 'Customer.CustomerId' with range xsd:integer.
+COMMENT http://example.org/ontology#Customer_Email Data property generated from source column 'Customer.Email' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_Fax Data property generated from source column 'Customer.Fax' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_FirstName Data property generated from source column 'Customer.FirstName' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_LastName Data property generated from source column 'Customer.LastName' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_Phone Data property generated from source column 'Customer.Phone' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_PostalCode Data property generated from source column 'Customer.PostalCode' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_State Data property generated from source column 'Customer.State' with range xsd:string.
+COMMENT http://example.org/ontology#Customer_hasSupportRep Object property generated from foreign key 'Customer.SupportRepId' referencing 'Employee.EmployeeId'.
+COMMENT http://example.org/ontology#Employee Class generated from source table 'Employee'.
+COMMENT http://example.org/ontology#Employee_Address Data property generated from source column 'Employee.Address' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_BirthDate Data property generated from source column 'Employee.BirthDate' with range xsd:datetime.
+COMMENT http://example.org/ontology#Employee_City Data property generated from source column 'Employee.City' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_Country Data property generated from source column 'Employee.Country' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_Email Data property generated from source column 'Employee.Email' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_EmployeeId Data property generated from source column 'Employee.EmployeeId' with range xsd:integer.
+COMMENT http://example.org/ontology#Employee_Fax Data property generated from source column 'Employee.Fax' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_FirstName Data property generated from source column 'Employee.FirstName' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_HireDate Data property generated from source column 'Employee.HireDate' with range xsd:datetime.
+COMMENT http://example.org/ontology#Employee_LastName Data property generated from source column 'Employee.LastName' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_Phone Data property generated from source column 'Employee.Phone' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_PostalCode Data property generated from source column 'Employee.PostalCode' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_ReportsTo Object property generated from foreign key 'Employee.ReportsTo' referencing 'Employee.EmployeeId'. This is an explicit recursive self-referential relationship within the Employee class.
+COMMENT http://example.org/ontology#Employee_State Data property generated from source column 'Employee.State' with range xsd:string.
+COMMENT http://example.org/ontology#Employee_Title Data property generated from source column 'Employee.Title' with range xsd:string.
+COMMENT http://example.org/ontology#Genre Class generated from source table 'Genre'.
+COMMENT http://example.org/ontology#Genre_GenreId Data property generated from source column 'Genre.GenreId' with range xsd:integer.
+COMMENT http://example.org/ontology#Genre_Name Data property generated from source column 'Genre.Name' with range xsd:string.
+COMMENT http://example.org/ontology#Invoice Class generated from source table 'Invoice'.
+COMMENT http://example.org/ontology#InvoiceLine Class generated from source table 'InvoiceLine'.
+COMMENT http://example.org/ontology#InvoiceLine_InvoiceLineId Data property generated from source column 'InvoiceLine.InvoiceLineId' with range xsd:integer.
+COMMENT http://example.org/ontology#InvoiceLine_Quantity Data property generated from source column 'InvoiceLine.Quantity' with range xsd:integer.
+COMMENT http://example.org/ontology#InvoiceLine_UnitPrice Data property generated from source column 'InvoiceLine.UnitPrice' with range xsd:decimal.
+COMMENT http://example.org/ontology#InvoiceLine_hasInvoice Object property generated from foreign key 'InvoiceLine.InvoiceId' referencing 'Invoice.InvoiceId'.
+COMMENT http://example.org/ontology#InvoiceLine_hasTrack Object property generated from foreign key 'InvoiceLine.TrackId' referencing 'Track.TrackId'.
+COMMENT http://example.org/ontology#Invoice_BillingAddress Data property generated from source column 'Invoice.BillingAddress' with range xsd:string.
+COMMENT http://example.org/ontology#Invoice_BillingCity Data property generated from source column 'Invoice.BillingCity' with range xsd:string.
+COMMENT http://example.org/ontology#Invoice_BillingCountry Data property generated from source column 'Invoice.BillingCountry' with range xsd:string.
+COMMENT http://example.org/ontology#Invoice_BillingPostalCode Data property generated from source column 'Invoice.BillingPostalCode' with range xsd:string.
+COMMENT http://example.org/ontology#Invoice_BillingState Data property generated from source column 'Invoice.BillingState' with range xsd:string.
+COMMENT http://example.org/ontology#Invoice_InvoiceDate Data property generated from source column 'Invoice.InvoiceDate' with range xsd:datetime.
+COMMENT http://example.org/ontology#Invoice_InvoiceId Data property generated from source column 'Invoice.InvoiceId' with range xsd:integer.
+COMMENT http://example.org/ontology#Invoice_Total Data property generated from source column 'Invoice.Total' with range xsd:decimal.
+COMMENT http://example.org/ontology#Invoice_hasCustomer Object property generated from foreign key 'Invoice.CustomerId' referencing 'Customer.CustomerId'.
+COMMENT http://example.org/ontology#MediaType Class generated from source table 'MediaType'.
+COMMENT http://example.org/ontology#MediaType_MediaTypeId Data property generated from source column 'MediaType.MediaTypeId' with range xsd:integer.
+COMMENT http://example.org/ontology#MediaType_Name Data property generated from source column 'MediaType.Name' with range xsd:string.
+COMMENT http://example.org/ontology#Playlist Class generated from source table 'Playlist'.
+COMMENT http://example.org/ontology#PlaylistTrack Class generated from source table 'PlaylistTrack'.
+COMMENT http://example.org/ontology#PlaylistTrack_hasPlaylist Object property generated from foreign key 'PlaylistTrack.PlaylistId' referencing 'Playlist.PlaylistId'.
+COMMENT http://example.org/ontology#PlaylistTrack_hasTrack Object property generated from foreign key 'PlaylistTrack.TrackId' referencing 'Track.TrackId'.
+COMMENT http://example.org/ontology#Playlist_Name Data property generated from source column 'Playlist.Name' with range xsd:string.
+COMMENT http://example.org/ontology#Playlist_PlaylistId Data property generated from source column 'Playlist.PlaylistId' with range xsd:integer.
+COMMENT http://example.org/ontology#Track Class generated from source table 'Track'.
+COMMENT http://example.org/ontology#Track_Bytes Data property generated from source column 'Track.Bytes' with range xsd:integer.
+COMMENT http://example.org/ontology#Track_Composer Data property generated from source column 'Track.Composer' with range xsd:string.
+COMMENT http://example.org/ontology#Track_Milliseconds Data property generated from source column 'Track.Milliseconds' with range xsd:integer.
+COMMENT http://example.org/ontology#Track_Name Data property generated from source column 'Track.Name' with range xsd:string.
+COMMENT http://example.org/ontology#Track_TrackId Data property generated from source column 'Track.TrackId' with range xsd:integer.
+COMMENT http://example.org/ontology#Track_UnitPrice Data property generated from source column 'Track.UnitPrice' with range xsd:decimal.
+COMMENT http://example.org/ontology#Track_hasAlbum Object property generated from foreign key 'Track.AlbumId' referencing 'Album.AlbumId'.
+COMMENT http://example.org/ontology#Track_hasGenre Object property generated from foreign key 'Track.GenreId' referencing 'Genre.GenreId'.
+COMMENT http://example.org/ontology#Track_hasMediaType Object property generated from foreign key 'Track.MediaTypeId' referencing 'MediaType.MediaTypeId'.
+DATAPROP http://example.org/ontology#Album_AlbumId http://example.org/ontology#Album http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Album_Title http://example.org/ontology#Album http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Artist_ArtistId http://example.org/ontology#Artist http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Artist_Name http://example.org/ontology#Artist http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_Address http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_City http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_Company http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_Country http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_CustomerId http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Customer_Email http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_Fax http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_FirstName http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_LastName http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_Phone http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_PostalCode http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Customer_State http://example.org/ontology#Customer http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_Address http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_BirthDate http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#dateTime
+DATAPROP http://example.org/ontology#Employee_City http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_Country http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_Email http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_EmployeeId http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Employee_Fax http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_FirstName http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_HireDate http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#dateTime
+DATAPROP http://example.org/ontology#Employee_LastName http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_Phone http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_PostalCode http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_State http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Employee_Title http://example.org/ontology#Employee http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Genre_GenreId http://example.org/ontology#Genre http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Genre_Name http://example.org/ontology#Genre http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#InvoiceLine_InvoiceLineId http://example.org/ontology#InvoiceLine http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#InvoiceLine_Quantity http://example.org/ontology#InvoiceLine http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#InvoiceLine_UnitPrice http://example.org/ontology#InvoiceLine http://www.w3.org/2001/XMLSchema#decimal
+DATAPROP http://example.org/ontology#Invoice_BillingAddress http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Invoice_BillingCity http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Invoice_BillingCountry http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Invoice_BillingPostalCode http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Invoice_BillingState http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Invoice_InvoiceDate http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#dateTime
+DATAPROP http://example.org/ontology#Invoice_InvoiceId http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Invoice_Total http://example.org/ontology#Invoice http://www.w3.org/2001/XMLSchema#decimal
+DATAPROP http://example.org/ontology#MediaType_MediaTypeId http://example.org/ontology#MediaType http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#MediaType_Name http://example.org/ontology#MediaType http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Playlist_Name http://example.org/ontology#Playlist http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Playlist_PlaylistId http://example.org/ontology#Playlist http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Track_Bytes http://example.org/ontology#Track http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Track_Composer http://example.org/ontology#Track http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Track_Milliseconds http://example.org/ontology#Track http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Track_Name http://example.org/ontology#Track http://www.w3.org/2001/XMLSchema#string
+DATAPROP http://example.org/ontology#Track_TrackId http://example.org/ontology#Track http://www.w3.org/2001/XMLSchema#integer
+DATAPROP http://example.org/ontology#Track_UnitPrice http://example.org/ontology#Track http://www.w3.org/2001/XMLSchema#decimal
+HASKEY http://example.org/ontology#Album http://example.org/ontology#Album_AlbumId
+HASKEY http://example.org/ontology#Artist http://example.org/ontology#Artist_ArtistId
+HASKEY http://example.org/ontology#Customer http://example.org/ontology#Customer_CustomerId
+HASKEY http://example.org/ontology#Employee http://example.org/ontology#Employee_EmployeeId
+HASKEY http://example.org/ontology#Genre http://example.org/ontology#Genre_GenreId
+HASKEY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_InvoiceId
+HASKEY http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_InvoiceLineId
+HASKEY http://example.org/ontology#MediaType http://example.org/ontology#MediaType_MediaTypeId
+HASKEY http://example.org/ontology#Playlist http://example.org/ontology#Playlist_PlaylistId
+HASKEY http://example.org/ontology#PlaylistTrack http://example.org/ontology#PlaylistTrack_hasPlaylist http://example.org/ontology#PlaylistTrack_hasTrack
+HASKEY http://example.org/ontology#Track http://example.org/ontology#Track_TrackId
+LABEL http://example.org/ontology#Album Album@en
+LABEL http://example.org/ontology#Album_AlbumId Album Id@en
+LABEL http://example.org/ontology#Album_Title Title@en
+LABEL http://example.org/ontology#Album_hasArtist Album has Artist@en
+LABEL http://example.org/ontology#Artist Artist@en
+LABEL http://example.org/ontology#Artist_ArtistId Artist Id@en
+LABEL http://example.org/ontology#Artist_Name Name@en
+LABEL http://example.org/ontology#Customer Customer@en
+LABEL http://example.org/ontology#Customer_Address Address@en
+LABEL http://example.org/ontology#Customer_City City@en
+LABEL http://example.org/ontology#Customer_Company Company@en
+LABEL http://example.org/ontology#Customer_Country Country@en
+LABEL http://example.org/ontology#Customer_CustomerId Customer Id@en
+LABEL http://example.org/ontology#Customer_Email Email@en
+LABEL http://example.org/ontology#Customer_Fax Fax@en
+LABEL http://example.org/ontology#Customer_FirstName First Name@en
+LABEL http://example.org/ontology#Customer_LastName Last Name@en
+LABEL http://example.org/ontology#Customer_Phone Phone@en
+LABEL http://example.org/ontology#Customer_PostalCode Postal Code@en
+LABEL http://example.org/ontology#Customer_State State@en
+LABEL http://example.org/ontology#Customer_hasSupportRep Customer has Support Rep@en
+LABEL http://example.org/ontology#Employee Employee@en
+LABEL http://example.org/ontology#Employee_Address Address@en
+LABEL http://example.org/ontology#Employee_BirthDate Birth Date@en
+LABEL http://example.org/ontology#Employee_City City@en
+LABEL http://example.org/ontology#Employee_Country Country@en
+LABEL http://example.org/ontology#Employee_Email Email@en
+LABEL http://example.org/ontology#Employee_EmployeeId Employee Id@en
+LABEL http://example.org/ontology#Employee_Fax Fax@en
+LABEL http://example.org/ontology#Employee_FirstName First Name@en
+LABEL http://example.org/ontology#Employee_HireDate Hire Date@en
+LABEL http://example.org/ontology#Employee_LastName Last Name@en
+LABEL http://example.org/ontology#Employee_Phone Phone@en
+LABEL http://example.org/ontology#Employee_PostalCode Postal Code@en
+LABEL http://example.org/ontology#Employee_ReportsTo Employee Reports To@en
+LABEL http://example.org/ontology#Employee_State State@en
+LABEL http://example.org/ontology#Employee_Title Title@en
+LABEL http://example.org/ontology#Genre Genre@en
+LABEL http://example.org/ontology#Genre_GenreId Genre Id@en
+LABEL http://example.org/ontology#Genre_Name Name@en
+LABEL http://example.org/ontology#Invoice Invoice@en
+LABEL http://example.org/ontology#InvoiceLine Invoice Line@en
+LABEL http://example.org/ontology#InvoiceLine_InvoiceLineId Invoice Line Id@en
+LABEL http://example.org/ontology#InvoiceLine_Quantity Quantity@en
+LABEL http://example.org/ontology#InvoiceLine_UnitPrice Unit Price@en
+LABEL http://example.org/ontology#InvoiceLine_hasInvoice Invoice Line has Invoice@en
+LABEL http://example.org/ontology#InvoiceLine_hasTrack Invoice Line has Track@en
+LABEL http://example.org/ontology#Invoice_BillingAddress Billing Address@en
+LABEL http://example.org/ontology#Invoice_BillingCity Billing City@en
+LABEL http://example.org/ontology#Invoice_BillingCountry Billing Country@en
+LABEL http://example.org/ontology#Invoice_BillingPostalCode Billing Postal Code@en
+LABEL http://example.org/ontology#Invoice_BillingState Billing State@en
+LABEL http://example.org/ontology#Invoice_InvoiceDate Invoice Date@en
+LABEL http://example.org/ontology#Invoice_InvoiceId Invoice Id@en
+LABEL http://example.org/ontology#Invoice_Total Total@en
+LABEL http://example.org/ontology#Invoice_hasCustomer Invoice has Customer@en
+LABEL http://example.org/ontology#MediaType Media Type@en
+LABEL http://example.org/ontology#MediaType_MediaTypeId Media Type Id@en
+LABEL http://example.org/ontology#MediaType_Name Name@en
+LABEL http://example.org/ontology#Playlist Playlist@en
+LABEL http://example.org/ontology#PlaylistTrack Playlist Track@en
+LABEL http://example.org/ontology#PlaylistTrack_hasPlaylist Playlist Track has Playlist@en
+LABEL http://example.org/ontology#PlaylistTrack_hasTrack Playlist Track has Track@en
+LABEL http://example.org/ontology#Playlist_Name Name@en
+LABEL http://example.org/ontology#Playlist_PlaylistId Playlist Id@en
+LABEL http://example.org/ontology#Track Track@en
+LABEL http://example.org/ontology#Track_Bytes Bytes@en
+LABEL http://example.org/ontology#Track_Composer Composer@en
+LABEL http://example.org/ontology#Track_Milliseconds Milliseconds@en
+LABEL http://example.org/ontology#Track_Name Name@en
+LABEL http://example.org/ontology#Track_TrackId Track Id@en
+LABEL http://example.org/ontology#Track_UnitPrice Unit Price@en
+LABEL http://example.org/ontology#Track_hasAlbum Track has Album@en
+LABEL http://example.org/ontology#Track_hasGenre Track has Genre@en
+LABEL http://example.org/ontology#Track_hasMediaType Track has Media Type@en
+OBJPROP http://example.org/ontology#Album_hasArtist http://example.org/ontology#Album http://example.org/ontology#Artist
+OBJPROP http://example.org/ontology#Customer_hasSupportRep http://example.org/ontology#Customer http://example.org/ontology#Employee
+OBJPROP http://example.org/ontology#Employee_ReportsTo http://example.org/ontology#Employee http://example.org/ontology#Employee
+OBJPROP http://example.org/ontology#InvoiceLine_hasInvoice http://example.org/ontology#InvoiceLine http://example.org/ontology#Invoice
+OBJPROP http://example.org/ontology#InvoiceLine_hasTrack http://example.org/ontology#InvoiceLine http://example.org/ontology#Track
+OBJPROP http://example.org/ontology#Invoice_hasCustomer http://example.org/ontology#Invoice http://example.org/ontology#Customer
+OBJPROP http://example.org/ontology#PlaylistTrack_hasPlaylist http://example.org/ontology#PlaylistTrack http://example.org/ontology#Playlist
+OBJPROP http://example.org/ontology#PlaylistTrack_hasTrack http://example.org/ontology#PlaylistTrack http://example.org/ontology#Track
+OBJPROP http://example.org/ontology#Track_hasAlbum http://example.org/ontology#Track http://example.org/ontology#Album
+OBJPROP http://example.org/ontology#Track_hasGenre http://example.org/ontology#Track http://example.org/ontology#Genre
+OBJPROP http://example.org/ontology#Track_hasMediaType http://example.org/ontology#Track http://example.org/ontology#MediaType
+ONLY http://example.org/ontology#Album http://example.org/ontology#Album_AlbumId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Album http://example.org/ontology#Album_Title http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Album http://example.org/ontology#Album_hasArtist http://example.org/ontology#Artist
+ONLY http://example.org/ontology#Artist http://example.org/ontology#Artist_ArtistId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Artist http://example.org/ontology#Artist_Name http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_Address http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_City http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_Company http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_Country http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_CustomerId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_Email http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_Fax http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_FirstName http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_LastName http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_Phone http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_PostalCode http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_State http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Customer http://example.org/ontology#Customer_hasSupportRep http://example.org/ontology#Employee
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_Address http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_BirthDate http://www.w3.org/2001/XMLSchema#dateTime
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_City http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_Country http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_Email http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_EmployeeId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_Fax http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_FirstName http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_HireDate http://www.w3.org/2001/XMLSchema#dateTime
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_LastName http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_Phone http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_PostalCode http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_ReportsTo http://example.org/ontology#Employee
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_State http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Employee http://example.org/ontology#Employee_Title http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Genre http://example.org/ontology#Genre_GenreId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Genre http://example.org/ontology#Genre_Name http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_BillingAddress http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_BillingCity http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_BillingCountry http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_BillingPostalCode http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_BillingState http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_InvoiceDate http://www.w3.org/2001/XMLSchema#dateTime
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_InvoiceId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_Total http://www.w3.org/2001/XMLSchema#decimal
+ONLY http://example.org/ontology#Invoice http://example.org/ontology#Invoice_hasCustomer http://example.org/ontology#Customer
+ONLY http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_InvoiceLineId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_Quantity http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_UnitPrice http://www.w3.org/2001/XMLSchema#decimal
+ONLY http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_hasInvoice http://example.org/ontology#Invoice
+ONLY http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_hasTrack http://example.org/ontology#Track
+ONLY http://example.org/ontology#MediaType http://example.org/ontology#MediaType_MediaTypeId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#MediaType http://example.org/ontology#MediaType_Name http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Playlist http://example.org/ontology#Playlist_Name http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Playlist http://example.org/ontology#Playlist_PlaylistId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#PlaylistTrack http://example.org/ontology#PlaylistTrack_hasPlaylist http://example.org/ontology#Playlist
+ONLY http://example.org/ontology#PlaylistTrack http://example.org/ontology#PlaylistTrack_hasTrack http://example.org/ontology#Track
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_Bytes http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_Composer http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_Milliseconds http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_Name http://www.w3.org/2001/XMLSchema#string
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_TrackId http://www.w3.org/2001/XMLSchema#integer
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_UnitPrice http://www.w3.org/2001/XMLSchema#decimal
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_hasAlbum http://example.org/ontology#Album
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_hasGenre http://example.org/ontology#Genre
+ONLY http://example.org/ontology#Track http://example.org/ontology#Track_hasMediaType http://example.org/ontology#MediaType
+PROV http://example.org/ontology#Album http://example.org/ontology/provenance/Album
+PROV http://example.org/ontology#Album_AlbumId http://example.org/ontology/provenance/Album/AlbumId
+PROV http://example.org/ontology#Album_Title http://example.org/ontology/provenance/Album/Title
+PROV http://example.org/ontology#Album_hasArtist http://example.org/ontology/provenance/Album/ArtistId
+PROV http://example.org/ontology#Artist http://example.org/ontology/provenance/Artist
+PROV http://example.org/ontology#Artist_ArtistId http://example.org/ontology/provenance/Artist/ArtistId
+PROV http://example.org/ontology#Artist_Name http://example.org/ontology/provenance/Artist/Name
+PROV http://example.org/ontology#Customer http://example.org/ontology/provenance/Customer
+PROV http://example.org/ontology#Customer_Address http://example.org/ontology/provenance/Customer/Address
+PROV http://example.org/ontology#Customer_City http://example.org/ontology/provenance/Customer/City
+PROV http://example.org/ontology#Customer_Company http://example.org/ontology/provenance/Customer/Company
+PROV http://example.org/ontology#Customer_Country http://example.org/ontology/provenance/Customer/Country
+PROV http://example.org/ontology#Customer_CustomerId http://example.org/ontology/provenance/Customer/CustomerId
+PROV http://example.org/ontology#Customer_Email http://example.org/ontology/provenance/Customer/Email
+PROV http://example.org/ontology#Customer_Fax http://example.org/ontology/provenance/Customer/Fax
+PROV http://example.org/ontology#Customer_FirstName http://example.org/ontology/provenance/Customer/FirstName
+PROV http://example.org/ontology#Customer_LastName http://example.org/ontology/provenance/Customer/LastName
+PROV http://example.org/ontology#Customer_Phone http://example.org/ontology/provenance/Customer/Phone
+PROV http://example.org/ontology#Customer_PostalCode http://example.org/ontology/provenance/Customer/PostalCode
+PROV http://example.org/ontology#Customer_State http://example.org/ontology/provenance/Customer/State
+PROV http://example.org/ontology#Customer_hasSupportRep http://example.org/ontology/provenance/Customer/SupportRepId
+PROV http://example.org/ontology#Employee http://example.org/ontology/provenance/Employee
+PROV http://example.org/ontology#Employee_Address http://example.org/ontology/provenance/Employee/Address
+PROV http://example.org/ontology#Employee_BirthDate http://example.org/ontology/provenance/Employee/BirthDate
+PROV http://example.org/ontology#Employee_City http://example.org/ontology/provenance/Employee/City
+PROV http://example.org/ontology#Employee_Country http://example.org/ontology/provenance/Employee/Country
+PROV http://example.org/ontology#Employee_Email http://example.org/ontology/provenance/Employee/Email
+PROV http://example.org/ontology#Employee_EmployeeId http://example.org/ontology/provenance/Employee/EmployeeId
+PROV http://example.org/ontology#Employee_Fax http://example.org/ontology/provenance/Employee/Fax
+PROV http://example.org/ontology#Employee_FirstName http://example.org/ontology/provenance/Employee/FirstName
+PROV http://example.org/ontology#Employee_HireDate http://example.org/ontology/provenance/Employee/HireDate
+PROV http://example.org/ontology#Employee_LastName http://example.org/ontology/provenance/Employee/LastName
+PROV http://example.org/ontology#Employee_Phone http://example.org/ontology/provenance/Employee/Phone
+PROV http://example.org/ontology#Employee_PostalCode http://example.org/ontology/provenance/Employee/PostalCode
+PROV http://example.org/ontology#Employee_ReportsTo http://example.org/ontology/provenance/Employee/ReportsTo
+PROV http://example.org/ontology#Employee_State http://example.org/ontology/provenance/Employee/State
+PROV http://example.org/ontology#Employee_Title http://example.org/ontology/provenance/Employee/Title
+PROV http://example.org/ontology#Genre http://example.org/ontology/provenance/Genre
+PROV http://example.org/ontology#Genre_GenreId http://example.org/ontology/provenance/Genre/GenreId
+PROV http://example.org/ontology#Genre_Name http://example.org/ontology/provenance/Genre/Name
+PROV http://example.org/ontology#Invoice http://example.org/ontology/provenance/Invoice
+PROV http://example.org/ontology#InvoiceLine http://example.org/ontology/provenance/InvoiceLine
+PROV http://example.org/ontology#InvoiceLine_InvoiceLineId http://example.org/ontology/provenance/InvoiceLine/InvoiceLineId
+PROV http://example.org/ontology#InvoiceLine_Quantity http://example.org/ontology/provenance/InvoiceLine/Quantity
+PROV http://example.org/ontology#InvoiceLine_UnitPrice http://example.org/ontology/provenance/InvoiceLine/UnitPrice
+PROV http://example.org/ontology#InvoiceLine_hasInvoice http://example.org/ontology/provenance/InvoiceLine/InvoiceId
+PROV http://example.org/ontology#InvoiceLine_hasTrack http://example.org/ontology/provenance/InvoiceLine/TrackId
+PROV http://example.org/ontology#Invoice_BillingAddress http://example.org/ontology/provenance/Invoice/BillingAddress
+PROV http://example.org/ontology#Invoice_BillingCity http://example.org/ontology/provenance/Invoice/BillingCity
+PROV http://example.org/ontology#Invoice_BillingCountry http://example.org/ontology/provenance/Invoice/BillingCountry
+PROV http://example.org/ontology#Invoice_BillingPostalCode http://example.org/ontology/provenance/Invoice/BillingPostalCode
+PROV http://example.org/ontology#Invoice_BillingState http://example.org/ontology/provenance/Invoice/BillingState
+PROV http://example.org/ontology#Invoice_InvoiceDate http://example.org/ontology/provenance/Invoice/InvoiceDate
+PROV http://example.org/ontology#Invoice_InvoiceId http://example.org/ontology/provenance/Invoice/InvoiceId
+PROV http://example.org/ontology#Invoice_Total http://example.org/ontology/provenance/Invoice/Total
+PROV http://example.org/ontology#Invoice_hasCustomer http://example.org/ontology/provenance/Invoice/CustomerId
+PROV http://example.org/ontology#MediaType http://example.org/ontology/provenance/MediaType
+PROV http://example.org/ontology#MediaType_MediaTypeId http://example.org/ontology/provenance/MediaType/MediaTypeId
+PROV http://example.org/ontology#MediaType_Name http://example.org/ontology/provenance/MediaType/Name
+PROV http://example.org/ontology#Playlist http://example.org/ontology/provenance/Playlist
+PROV http://example.org/ontology#PlaylistTrack http://example.org/ontology/provenance/PlaylistTrack
+PROV http://example.org/ontology#PlaylistTrack_hasPlaylist http://example.org/ontology/provenance/PlaylistTrack/PlaylistId
+PROV http://example.org/ontology#PlaylistTrack_hasTrack http://example.org/ontology/provenance/PlaylistTrack/TrackId
+PROV http://example.org/ontology#Playlist_Name http://example.org/ontology/provenance/Playlist/Name
+PROV http://example.org/ontology#Playlist_PlaylistId http://example.org/ontology/provenance/Playlist/PlaylistId
+PROV http://example.org/ontology#Track http://example.org/ontology/provenance/Track
+PROV http://example.org/ontology#Track_Bytes http://example.org/ontology/provenance/Track/Bytes
+PROV http://example.org/ontology#Track_Composer http://example.org/ontology/provenance/Track/Composer
+PROV http://example.org/ontology#Track_Milliseconds http://example.org/ontology/provenance/Track/Milliseconds
+PROV http://example.org/ontology#Track_Name http://example.org/ontology/provenance/Track/Name
+PROV http://example.org/ontology#Track_TrackId http://example.org/ontology/provenance/Track/TrackId
+PROV http://example.org/ontology#Track_UnitPrice http://example.org/ontology/provenance/Track/UnitPrice
+PROV http://example.org/ontology#Track_hasAlbum http://example.org/ontology/provenance/Track/AlbumId
+PROV http://example.org/ontology#Track_hasGenre http://example.org/ontology/provenance/Track/GenreId
+PROV http://example.org/ontology#Track_hasMediaType http://example.org/ontology/provenance/Track/MediaTypeId
+SOME http://example.org/ontology#Album http://example.org/ontology#Album_AlbumId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Album http://example.org/ontology#Album_Title http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Album http://example.org/ontology#Album_hasArtist http://example.org/ontology#Artist
+SOME http://example.org/ontology#Artist http://example.org/ontology#Artist_ArtistId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Customer http://example.org/ontology#Customer_CustomerId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Customer http://example.org/ontology#Customer_Email http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Customer http://example.org/ontology#Customer_FirstName http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Customer http://example.org/ontology#Customer_LastName http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Employee http://example.org/ontology#Employee_EmployeeId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Employee http://example.org/ontology#Employee_FirstName http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Employee http://example.org/ontology#Employee_LastName http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Genre http://example.org/ontology#Genre_GenreId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Invoice http://example.org/ontology#Invoice_InvoiceDate http://www.w3.org/2001/XMLSchema#dateTime
+SOME http://example.org/ontology#Invoice http://example.org/ontology#Invoice_InvoiceId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Invoice http://example.org/ontology#Invoice_Total http://www.w3.org/2001/XMLSchema#decimal
+SOME http://example.org/ontology#Invoice http://example.org/ontology#Invoice_hasCustomer http://example.org/ontology#Customer
+SOME http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_InvoiceLineId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_Quantity http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_UnitPrice http://www.w3.org/2001/XMLSchema#decimal
+SOME http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_hasInvoice http://example.org/ontology#Invoice
+SOME http://example.org/ontology#InvoiceLine http://example.org/ontology#InvoiceLine_hasTrack http://example.org/ontology#Track
+SOME http://example.org/ontology#MediaType http://example.org/ontology#MediaType_MediaTypeId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Playlist http://example.org/ontology#Playlist_PlaylistId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#PlaylistTrack http://example.org/ontology#PlaylistTrack_hasPlaylist http://example.org/ontology#Playlist
+SOME http://example.org/ontology#PlaylistTrack http://example.org/ontology#PlaylistTrack_hasTrack http://example.org/ontology#Track
+SOME http://example.org/ontology#Track http://example.org/ontology#Track_Milliseconds http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Track http://example.org/ontology#Track_Name http://www.w3.org/2001/XMLSchema#string
+SOME http://example.org/ontology#Track http://example.org/ontology#Track_TrackId http://www.w3.org/2001/XMLSchema#integer
+SOME http://example.org/ontology#Track http://example.org/ontology#Track_UnitPrice http://www.w3.org/2001/XMLSchema#decimal
+SOME http://example.org/ontology#Track http://example.org/ontology#Track_hasMediaType http://example.org/ontology#MediaType
+VALID True errors=0

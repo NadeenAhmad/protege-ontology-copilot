@@ -162,6 +162,7 @@ The activity log is **on by default**.
 ## In this repository
 
 - `protege-ontology-copilot-0.9.39.jar`: the plugin.
+- [`source/`](source/): the source code (build and test instructions in [`source/README.md`](source/README.md)).
 - `update.properties`, `ontology-copilot.repository`, `readme.html`: what Protégé's plugin installer reads.
 - `images/`: the logos, screenshots and the demo GIF used here.
 - [`docs/RECOMMENDER.md`](docs/RECOMMENDER.md): how Ontology Copilot recommends a generation method.

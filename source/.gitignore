@@ -1,0 +1,15 @@
+# Build output
+target/
+verification-logs/
+*.class
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Local Python environments and caches
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Since 0.9.26: the Ontology Copilot tab. The class hierarchy on the left shows what Apply adds;
+     the Copilot gets the rest of the window. -->
+<layout>
+    <VSNode splits="0.2 0.8">
+        <CNode>
+            <Component label="Class hierarchy">
+                <Property id="pluginId" value="org.protege.editor.owl.OWLAssertedClassHierarchy"/>
+            </Component>
+        </CNode>
+        <CNode>
+            <Component label="Ontology Copilot">
+                <Property id="pluginId" value="protege-ontology-copilot-integrated-090.OntologyCopilotIntegratedView090"/>
+            </Component>
+        </CNode>
+    </VSNode>
+</layout>

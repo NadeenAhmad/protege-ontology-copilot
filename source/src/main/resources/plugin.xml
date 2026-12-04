@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?eclipse version="3.0"?>
+<plugin>
+  <extension id="OntologyCopilotIntegratedView090"
+             point="org.protege.editor.core.application.ViewComponent">
+    <label value="Ontology Copilot (0.9.39)"/>
+    <class value="com.example.protege.copilot.OntologyCopilotView"/>
+    <headerColor value="@org.protege.ontologycolor"/>
+    <category value="@org.protege.ontologycategory"/>
+  </extension>
+  <!-- Since 0.9.26: its own tab (Window > Tabs > Ontology Copilot), with the whole window. -->
+  <extension id="OntologyCopilotTab"
+             point="org.protege.editor.core.application.WorkspaceTab">
+    <label value="Ontology Copilot"/>
+    <class value="org.protege.editor.owl.ui.OWLWorkspaceViewsTab"/>
+    <editorKitId value="OWLEditorKit"/>
+    <index value="Y"/>
+    <protegeDefaultTab value="true"/>
+    <defaultViewConfigFileName value="viewconfig-copilottab.xml"/>
+  </extension>
+</plugin>
